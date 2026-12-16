@@ -22,9 +22,9 @@ flowchart LR
 
 ## Screenshots
 
-![Live Multi-User Sync](./screenshots/live-sync.png)
+![Live Multi-User Sync](./screenshots/live-sync.jpeg)
 
-![AWS ECS Service Status](./screenshots/ecs-status.png)
+![AWS ECS Service Status](./screenshots/ecs-status.jpeg)
 
 ## Run Locally
 
